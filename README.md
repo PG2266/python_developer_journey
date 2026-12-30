@@ -1,1 +1,1 @@
-# python_developer_journey
+My Python Developer Journey - Learning Git and GitHub
